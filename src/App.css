@@ -1,0 +1,53 @@
+.gradiente{
+    background: #3E5151;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, #DECBA4, #3E5151);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right, #DECBA4, #3E5151); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+    
+}
+.transparente{
+    background-color: transparent;
+}
+
+h2{
+    color: white;
+    text-decoration:solid;
+}
+
+nav li a:hover {
+    background: #789e9e !important;
+    color: white !important;
+}
+
+.misBotones{
+    background: #3E5151;
+    color: white    ;
+}
+.misBotones:hover {
+    background: #DECBA4 !important;
+}
+
+#logo {
+    border: 2px solid black;
+    box-shadow: 7px 6px 5px black;
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+    width: 60px;
+    height: 60px;
+    display: inline-block;
+}
+
+.comentarios{
+    text-align: justify;
+    color: white;
+}
+#myTextarea{
+    resize: none;
+}
+footer{
+    text-align: center;
+    font-size:xx-large;
+    text-decoration:solid;
+    color:white;
+
+}
